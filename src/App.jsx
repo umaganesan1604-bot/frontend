@@ -13,6 +13,8 @@ import { Routes, Route } from 'react-router-dom'
 import Home from './components/Home'
 import Ques from './components/Ques'
 import Chatbot from './components/Chatbot'
+import Crash from './pages/Crash'
+import ErrorBoundry from './components/ErrorBoundry'
 const App = () => {
   
   return (
@@ -26,13 +28,15 @@ const App = () => {
      
       <div className="flex">
         <Sidebar/>
+        <ErrorBoundry>
         <Routes>
           <Route path="/" element={<Dashboard/>}/>
           <Route path="/about" element={<About/>}/>
           <Route path="/students" element={<Students/>}/>
           <Route path="/settings" element={<Settings/>}/>
+          <Route path="/crash" element={<Crash/>}/>
         </Routes>
-       
+       </ErrorBoundry>
        {/* <Counter/> */}
       </div>
 <Footer/>
