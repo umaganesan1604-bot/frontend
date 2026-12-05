@@ -14,6 +14,8 @@ import Home from './components/Home'
 import Ques from './components/Ques'
 import Chatbot from './components/Chatbot'
 import Crash from './pages/Crash'
+import Register from './pages/Register';
+import Login from './pages/Login';
 import ErrorBoundry from './components/ErrorBoundry'
 const App = () => {
   
@@ -35,6 +37,9 @@ const App = () => {
           <Route path="/students" element={<Students/>}/>
           <Route path="/settings" element={<Settings/>}/>
           <Route path="/crash" element={<Crash/>}/>
+          <Route path="/register" element={<Register/>}/>
+          <Route path="/login" element={<Login/>}/>
+          
         </Routes>
        </ErrorBoundry>
        {/* <Counter/> */}
